@@ -102,3 +102,4 @@ Never squash-merge `main` into `develop`. Squash merges between long-lived branc
 - Do not manually open large “sync” PRs without resolving branch alignment first.
 - Do not use `feat:` on sync PRs — use `chore: sync main after release`.
 - Do not use `feat!:` or repeat a feature title on **`develop` → `main` promotion** merges — use `chore: promote develop to main`. Breaking changes belong on the squash merge into `develop` only.
+- Do not delete the `gh-pages` branch because it is used to host the documentation site source
